@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>box flex</title>
+    <link rel="stylesheet" href="styles/nav.css">
+    <link rel="stylesheet" href="styles/style.css">
+
+    <style>
+        .containar div{
+            border: 2px solid red;
+            height: 50px;
+            font-size: 2em;
+            width: 100px;
+            
+        }
+
+        .preant div{
+            border: 2px solid yellowgreen;
+            height: 150px;
+            width: 150px;
+            background-color: rgb(243, 100, 183);
+
+        }
+
+        .preant{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+
+        .containar{
+            display: flex;
+        }
+
+         .box-container div{
+            border: 2px solid blueviolet;
+            height:150px;
+            width: 150px;
+            font-size: 2em;
+            /* gap: 20px; */
+        }
+        .box-container{
+            display: flex;
+            gap: 5px;
+        }
+       .div1 div{
+          border: 2px solid blueviolet;
+            height:150px;
+            width: 150px;
+            font-size: 2em;
+            background-color: chartreuse;
+       }
+       .div1{
+        display: flex;
+        justify-content:space-between;
+       }
+
+
+    </style>
+</head>
+<header>
+    <nav>
+        <ul>
+            <li><a href="auto.html">auto</a></li>
+            <li><a href="blogs.html">blogs</a></li>
+            <li><a href="center.html">center</a></li>
+            <li><a href="flex.html">flex</a></li>
+            <li><a href="form.html">form</a></li>
+            <li><a href="table.html">table</a></li>
+            <li><a href="video.html">video</a></li>
+        </ul>
+    </nav>
+      
+    </header>
+<body>
+    <div class="containar">
+        <div>1</div>                                                           
+        <div>2</div>                                                           
+        <div>3</div>                                                           
+        <div>4</div>                                                           
+        <div>5</div>                                                           
+    </div>
+
+    <div class="box-container">
+        <!-- .box{$}*6 -->
+          <div class="box">1</div>
+          <div class="box">2</div>
+          <div class="box">3</div>
+          <div class="box">4</div>
+          <div class="box">5</div>
+          <div class="box">6</div>
+    </div>
+    <div class="preant">
+         <!-- display: flex;
+            flex-wrap: wrap;
+            gap: 5px; -->
+        <div class="child">1</div>
+        <div class="child">2</div>
+        <div class="child">3</div>
+        <div class="child">4</div>
+        <div class="child">5</div>
+        <div class="child">6</div>
+        <div class="child">7</div>
+        <div class="child">8</div>
+        <div class="child">9</div>
+        <div class="child">10</div>
+        <div class="child">11</div>
+        <div class="child">12</div>
+        <div class="child">13</div>
+        <div class="child">14</div>
+        <div class="child">15</div>
+        <div class="child">16</div>
+        <div class="child">17</div>
+        <div class="child">18</div>
+        <div class="child">19</div>
+        <div class="child">20</div>
+        <div class="child">21</div>
+        <div class="child">22</div>
+        <div class="child">23</div>
+        <div class="child">24</div>
+        <div class="child">25</div>
+        <div class="child">26</div>
+        <div class="child">27</div>
+        <div class="child">28</div>
+        <div class="child">29</div>
+        <div class="child">30</div>
+    </div>
+    <div class="div1">
+         <!-- .div1 div{
+          border: 2px solid blueviolet;
+            height:150px;
+            width: 150px;
+            font-size: 2em;
+            background-color: chartreuse;
+       }
+       .div1{
+        display: flex;
+        justify-content:space-between;
+       } -->
+        <h2>justify-content</h2>
+        <div class="div">1</div>
+        <div class="div">2</div>
+        <div class="div">3</div>
+        <div class="div">3</div>
+    </div>
+</body>
+</html>

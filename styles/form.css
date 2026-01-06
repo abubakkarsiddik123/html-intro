@@ -1,0 +1,15 @@
+form .info label{
+    display: block;
+    margin: 15px;
+}
+
+body{
+    background-color: aquamarine;
+}
+
+.jamal{
+    font-size: 30px;
+    display: block;
+    text-align: center;
+    text-transform:capitalize;
+}
